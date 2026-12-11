@@ -1,0 +1,7 @@
+# Core + offline demo: NO third-party packages needed (stdlib only).
+# Optional, only for real integrations:
+gspread>=6.0            # Google Sheets
+google-auth>=2.0        # service-account auth (Sheets + Calendar)
+google-api-python-client>=2.0   # Google Calendar
+google-auth-oauthlib>=1.2       # Gmail OAuth 2.0 web authorization
+cryptography>=42        # required for: python main.py app

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campus-autopilot//EN
+BEGIN:VEVENT
+UID:b53e1611-03c8-421b-ab99-fa71173db3f8@campus-autopilot
+DTSTAMP:20261210T090922Z
+DTSTART:20261222T143000
+DTEND:20261222T150000
+SUMMARY:[Exam] Viva voce for Networks Lab on 22 December 2026
+DESCRIPTION:The viva voce examination for Computer Networks Lab will be held on 22 December 2026 at 2:30 PM in Lab 3. Bring your lab
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

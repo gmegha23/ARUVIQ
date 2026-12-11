@@ -1,0 +1,7 @@
+From: Examination Cell <exams@college.example>
+Subject: End-semester exam: Data Structures on 18 December 2026
+Date: 2026-12-09 11:00
+
+The end-semester examination for Data Structures (CS201) will be held on 18 December 2026 at 10:00 AM in Exam Hall B. Carry your ID card. Hall tickets are available on the student portal.
+
+Exam Cell

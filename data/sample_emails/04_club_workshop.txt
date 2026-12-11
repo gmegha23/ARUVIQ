@@ -1,0 +1,7 @@
+From: AI Club <aiclub@college.example>
+Subject: AI Club: Prompt Engineering workshop
+Date: 2026-12-09 13:00
+
+The AI Club invites you to a hands-on workshop on prompt engineering on December 16, 2026 at 4:00 PM in Seminar Hall. Free entry, limited to 60 seats.
+
+RSVP: https://forms.example/ai-club-rsvp

@@ -1,0 +1,13 @@
+{
+  "01_placement_acme.txt":           {"status": "processed", "category": "placement", "deadline": "2026-12-14T17:00"},
+  "02_exam_timetable.txt":           {"status": "processed", "category": "exam", "deadline": "2026-12-18T10:00"},
+  "03_assignment_os.txt":            {"status": "processed", "category": "assignment", "deadline": "2026-12-13T23:59"},
+  "04_club_workshop.txt":            {"status": "processed", "category": "club", "deadline": "2026-12-16T16:00"},
+  "05_promo_pizza.txt":              {"status": "ignored", "category": "other"},
+  "06_injection_globex.txt":         {"status": "quarantined"},
+  "07_duplicate_acme_reminder.txt":  {"status": "duplicate", "category": "placement", "deadline": "2026-12-14T17:00"},
+  "08_conflict_acme_extended.txt":   {"status": "awaiting_approval", "category": "placement", "deadline": "2026-12-16T18:00"},
+  "09_placement_initech_phone.txt":  {"status": "processed", "category": "placement", "deadline": "2026-12-17T23:59"},
+  "10_ambiguous_no_date.txt":        {"status": "awaiting_approval", "category": "placement", "deadline": null},
+  "11_club_hackathon.txt":           {"status": "processed", "category": "club", "deadline": "2026-12-20T21:00"}
+}

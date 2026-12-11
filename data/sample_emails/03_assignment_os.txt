@@ -1,0 +1,7 @@
+From: Prof. Mehta <mehta@college.example>
+Subject: OS Assignment 3 – submission deadline 13 December 2026
+Date: 2026-12-09 12:30
+
+Please submit Operating Systems Assignment 3 (process scheduling) on the LMS before 13 December 2026, 11:59 PM. Late submissions lose 10% per day.
+
+Submission link: https://lms.college.example/os/a3

@@ -1,0 +1,7 @@
+From: Coding Club <coding@college.example>
+Subject: Hack the Campus – 24-hour hackathon
+Date: 2026-12-10 11:00
+
+The Coding Club presents Hack the Campus, a 24-hour hackathon. Registrations are open till 20 December 2026, 9:00 PM. Teams of 2-4.
+
+Sign up: https://forms.example/hack-the-campus

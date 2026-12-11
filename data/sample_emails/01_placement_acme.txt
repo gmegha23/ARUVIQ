@@ -1,0 +1,14 @@
+From: Training & Placement Cell <tnp@college.example>
+Subject: Acme Technologies campus drive – registration closes 14 December 2026
+Date: 2026-12-09 10:15
+
+Dear students,
+
+Acme Technologies will be visiting campus for hiring Software Engineer Trainees (Class of 2027).
+
+Eligibility: CGPA 7.0 and above, no active backlogs, CSE/IT/ECE. Registration closes on 14 December 2026 at 5:00 PM.
+
+Register here: https://portal.college.example/drives/acme
+
+Regards,
+T&P Cell
